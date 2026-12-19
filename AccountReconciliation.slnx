@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AccountReconciliation.Console/AccountReconciliation.Console.csproj" />
+    <Project Path="src/AccountReconciliation.Core/AccountReconciliation.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AccountReconciliation.Core.Tests/AccountReconciliation.Core.Tests.csproj" />
+  </Folder>
+</Solution>
